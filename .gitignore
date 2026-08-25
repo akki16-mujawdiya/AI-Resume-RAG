@@ -1,0 +1,28 @@
+
+meaning/
+
+# Environment variables
+.env
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+
+# Virtual environment
+venv/
+.venv/
+
+# FAISS generated database
+faiss_index/
+
+# Local/private resume files
+resumes/
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
